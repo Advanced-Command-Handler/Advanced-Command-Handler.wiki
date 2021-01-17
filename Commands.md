@@ -1,4 +1,4 @@
-Here you can see and example of a command :
+Here you can see an example of a command:
 
 ```js
 const {Command} = require('advanced-command-handler');
