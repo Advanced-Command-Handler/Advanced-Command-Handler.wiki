@@ -1,4 +1,3 @@
-# Commands
 Here you can see and example of a command :
 
 ```js
