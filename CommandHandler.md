@@ -1,6 +1,4 @@
 The CommandHandler namespace contains some functions and variables that you can see here:
-> Note:
-> I'm using a namespace because it simplifies places where you want to have all the functions/variables that the CommandHandler offers, without importing it in every command/event/other.
 
 | Field                           | Description                                                                                        | Type                                    |
 | ------------------------------- | -------------------------------------------------------------------------------------------------- | --------------------------------------- |
@@ -15,6 +13,9 @@ The CommandHandler namespace contains some functions and variables that you can 
 | `prefixes`                      | Prefixes that you put in the `create` function.                                                    | `String[]`                              |
 | `owners`                        | Owners that you put in the `create` function.                                                      | `SnowFlake[]`                           |
 | `version`                       | The version of the handler (equivalent to `package.json` version).                                 | `string`                                |
+
+> Note:
+> I'm using a namespace because it simplifies places where you want to have all the functions/variables that the CommandHandler offers, without importing it in every command/event/other.
 
 ## CommandHandler events
 
