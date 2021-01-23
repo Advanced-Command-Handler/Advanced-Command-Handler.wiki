@@ -7,10 +7,9 @@ There is also an "example" within the `tests` folder.
 
 ## Documentation
 
+There is an automatically-generated documentation [here](https://ayfri.github.io/Advanced-Command-Handler/).<br>
 You can see how to use this library [here](https://github.com/Ayfri/Advanced-Command-Handler/wiki/How-to-use-it).<br>
-Documentation is not ready for now, but I'll try to upload a site via GitHub pages (or on Heroku or something similar), with automatically generated documentation.
 
-For now, you can go to the other wiki pages.
 
 - [BetterEmbeds & Templates](https://github.com/Ayfri/Advanced-Command-Handler/wiki/BetterEmbed-and-templates)<br>
 - [Client class](https://github.com/Ayfri/Advanced-Command-Handler/wiki/AdvancedClient)<br>
