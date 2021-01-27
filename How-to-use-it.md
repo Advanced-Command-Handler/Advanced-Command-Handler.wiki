@@ -3,7 +3,7 @@
 To install the command handler, install [`Node.js`](https://nodejs.org/en/) (in the latest LTS version) and then in a terminal run this command where you want your bot `npm install --save advanced-command-handler`.
 After, you create your main file and adds this into it :
 
-## Configuration
+# Configuration
 
 ```js
 const {CommandHandler} = require('advanced-command-handler');
