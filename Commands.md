@@ -27,11 +27,4 @@ module.exports = new Command(
 
 **You have to put the command into a category folder into your commands folder like in the example.**
 
-## Members
-This presents the members of the `Command` class.
-
-| Method                          | Description                                                                                                                                       | Returning Type        |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------- |
-| `getMissingPermission(message)` | Returns the missing permissions.                                                                                                                  | `PermissionsString[]` |
-| `getMissingTags(message)`       | Returns the missing tags.                                                                                                                         | `Tag[]`               |
-| `isInRightChannel(message)`     | Returns `true` if the command has been executed in a channel present in the `channels` property (if present, otherwise `true`) otherwise `false`. | `Boolean`             |
+### [Documentation](https://ayfri.github.io/Advanced-Command-Handler/classes/classes_command.command.html)
