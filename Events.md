@@ -14,9 +14,4 @@ module.exports = new Event(
 ```
 The property `name` should be equal to the discord.js event you want to use, like `message`.
 
-## Members
-
-| Method           | Description                                      | Returning Type |
-| ---------------- | ------------------------------------------------ | -------------- |
-| `bind(client)`   | Bind the Event to the [Client](#client-class).   | `void`         |
-| `unbind(client)` | Unbind the Event to the [Client](#client-class). | `void`         |
+### [Documentation](https://ayfri.github.io/Advanced-Command-Handler/classes/classes_event.event.html)
