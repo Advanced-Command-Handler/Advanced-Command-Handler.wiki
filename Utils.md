@@ -1,6 +1,14 @@
-There are many functions that can be used in many places to avoid duplicating code, you can see a list here:
-| Name                                                                       | Description                                                                                                                                   | Returning                       |
-| -------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
-| `argError(message, error, command)`                                        | Send an embed that explains the argument error and shows correct syntax.                                                                   | `BetterEmbed`                   |
-| `async getThing(datatype, text)`                                           | Search for the `dataType` (like an user or command) into the client and in the `text`. If `text` is a message it will look into its mentions. | Datatype you entered or `null` |
-| `permissionsError(message, missingPermissions, command, isFromBot = true)` | Send an embed that explains which permissions are missing.                                                                                    | `BetterEmbed`                   |
+There are many utils functions that can be used in many places to avoid duplicating code, you can see a list here:
+# Errors
+- [ArgError](https://ayfri.github.io/Advanced-Command-Handler/modules/utils_argerror.html) : Send an argument error.
+- [CodeError](https://ayfri.github.io/Advanced-Command-Handler/modules/utils_codeerror.html) : Send an internal error.
+- [PermissionsError](https://ayfri.github.io/Advanced-Command-Handler/modules/utils_permissionserror.html) : Send a permission error.
+
+# Arguments
+- [GetThing](https://ayfri.github.io/Advanced-Command-Handler/modules/utils_getthing.html) : Get easily arguments of a given type.
+
+# Other
+- [CutIfTooLong](https://ayfri.github.io/Advanced-Command-Handler/modules/utils_utils.html#cutiftoolong) : Cut a text at a given length (if too long).
+- [GetKeyByValue](https://ayfri.github.io/Advanced-Command-Handler/modules/utils_utils.html#getkeybyvalue) : Get a key from a value in an object.
+- [IsOwner](https://ayfri.github.io/Advanced-Command-Handler/modules/utils_utils.html#isowner) : Returns `true` if the given ID is included in the owners set in [`CommandHandler.create`](https://ayfri.github.io/Advanced-Command-Handler/modules/commandhandler.commandhandler-1.html#create-1).
+- [Random](https://ayfri.github.io/Advanced-Command-Handler/modules/utils_utils.html#random) : Returns a random value from an array.
