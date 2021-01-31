@@ -9,4 +9,4 @@ The CommandHandler namespace contains some functions and variables that you can 
 The CommandHandler class is extending the `EventEmitter` class, which means that there are events that can be hooked.
 
 You can see the list here:<br>
-### [CommandHandlerEvents documentation](https://ayfri.github.io/Advanced-Command-Handler/modules/commandhandler.commandhandler-1.html#commandhandlerevents)
+### [CommandHandler Events documentation](https://ayfri.github.io/Advanced-Command-Handler/modules/commandhandler.commandhandler-1.html#commandhandlerevents)
