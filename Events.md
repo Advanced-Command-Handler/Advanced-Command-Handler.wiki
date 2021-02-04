@@ -14,4 +14,4 @@ module.exports = new Event(
 ```
 The property `name` should be equal to the discord.js event you want to use, like `message`.
 
-### [Documentation](https://ayfri.github.io/Advanced-Command-Handler/classes/classes_event.event.html)
+### [Documentation](https://advanced-command-handler.github.io/Advanced-Command-Handler/classes/classes_event.event.html)
