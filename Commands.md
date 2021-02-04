@@ -44,7 +44,7 @@ module.exports = new Command(
 > Note:
 > Command function car get any argument you put with a custom message event.
 
-**You have to put the command into a category folder into your commands folder like in the examples & tests.**
+**You have to put the command into a category folder into your commands folder like in the examples & tests.**<br>
 This will also automatically set the `category` property of the command.
 
 ### [Documentation](https://advanced-command-handler.github.io/Advanced-Command-Handler/classes/classes_command.command.html)
