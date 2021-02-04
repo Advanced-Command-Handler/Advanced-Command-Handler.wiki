@@ -16,7 +16,7 @@ module.exports = new Command(
 		cooldown: 0,
 	},
 	async (handler, message, args) => {
-		// Your code goes here.
+		// Code goes here.
 	}
 );
 ```
@@ -40,7 +40,7 @@ module.exports = new Command(
 		// Code goes here.
 	}
 );
-
+```
 > Note:
 > Command function car get any argument you put with a custom message event.
 
