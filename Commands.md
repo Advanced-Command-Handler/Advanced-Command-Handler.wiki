@@ -1,5 +1,4 @@
-Here you can see an example of a command:
-
+Commands are the principal objects for this library, you can see here how to create a command and the defaults value :
 ```js
 const {Command} = require('advanced-command-handler');
 module.exports = new Command(
@@ -12,7 +11,7 @@ module.exports = new Command(
 		tags: [],
 		aliases: [],
 		userPermissions: [],
-		clientPermissions: [],
+		clientPermissions: ['SEND_MESSAGES'],
 		channels: [],
 		cooldown: 0,
 	},
@@ -22,17 +21,16 @@ module.exports = new Command(
 );
 ```
 
-Complete example:
+And you can see a "complete" example of what a command could look like :
 ```js
 const {Command, Tag} = require('advanced-command-handler');
 module.exports = new Command(
 	{
 		name: 'kick',
 		description: 'Kicks the person you want.',
-		// Optionnals :
 		usage: 'kick <user> [reason]',
 		category: 'moderation',
-		tags: [Tags.guildOnly],
+		tags: [Tag.guildOnly],
 		aliases: ['k', 'eject'],
 		userPermissions: ['KICK_MEMBERS'],
 		clientPermissions: ['KICK_MEMBERS'],
