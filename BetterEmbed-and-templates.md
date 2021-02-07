@@ -10,13 +10,14 @@ This is a class for creating Embed Object, but a bit simpler like this :
 
 ```js
 // MessageEmbed:
-const MessageEmbed = require('discord.js');
+const {MessageEmbed} = require('discord.js');
 const embed = new MessageEmbed();
 embed.setImage('url');
 embed.setAuthor('name', 'icon_url');
 embed.setTimestamp();
 embed.setFooter(client.user.username, client.user.displayAvatarURL());
-// ...
+
+// Cutting the text if too long:
 embed.setDescription(embed.description.slice(0, 2048));
 
 // BetterEmbed:
