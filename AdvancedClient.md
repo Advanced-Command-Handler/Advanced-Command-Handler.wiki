@@ -2,4 +2,4 @@ The AdvancedClient is a class extending from [`Discord.js#Client`](https://disco
 
 ### Documentation
 
-[AdvancedClient](https://advanced-command-handler.github.io/Advanced-Command-Handler/classes/classes_advancedclient.advancedclient.html)
+[AdvancedClient](https://advanced-command-handler.github.io/docs/classes/advancedclient.html)
