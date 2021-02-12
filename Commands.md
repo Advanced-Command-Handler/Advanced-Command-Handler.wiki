@@ -47,4 +47,4 @@ module.exports = new Command(
 **You have to put the command into a category folder into your commands folder like in the examples & tests.**<br>
 This will also automatically set the `category` property of the command.
 
-### [Documentation](https://advanced-command-handler.github.io/Advanced-Command-Handler/classes/classes_command.command.html)
+### [Documentation](https://advanced-command-handler.github.io/docs/classes/command.html)
