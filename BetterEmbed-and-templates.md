@@ -1,4 +1,4 @@
-The BetterEmbed class is a class from the [`discord.js-better-embed`](https://www.npmjs.com/package/discord.js-better-embed) library that I've made, you can see the code [here](https://github.com/Advanced-Command-Handler/Discord.js-Better-Embed).
+BetterEmbed is a class from the [`discord.js-better-embed`](https://www.npmjs.com/package/discord.js-better-embed) library that I've made, you can see the code [here](https://github.com/Advanced-Command-Handler/Discord.js-Better-Embed).
 
 It has these fields: 
 | Name             | Description                                                            |
