@@ -38,4 +38,4 @@ const colors = {
 	default: '#cccccc',
 };
 ```
-### [Documentation](https://advanced-command-handler.github.io/Advanced-Command-Handler/classes/utils_logger.logger.html)
+### [Documentation](https://advanced-command-handler.github.io/docs/classes/logger.html)
