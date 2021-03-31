@@ -23,12 +23,10 @@ embed.setDescription(embed.description.slice(0, 2048));
 // BetterEmbed:
 const {BetterEmbed} = require('advanced-command-handler');
 const embed = BetterEmbed.fromTemplate('basic', {
-	image: 'url',
-	author: {
-		name: 'name',
-		icon_url: 'icon_url',
-	},
+    client,
 });
+embed.setImage('url');
+embed.setAuthor('name', 'icon_url');
 
 embed.cutIfTooLong();
 ```
