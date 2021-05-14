@@ -1,10 +1,14 @@
 BetterEmbed is a class from the [`discord.js-better-embed`](https://www.npmjs.com/package/discord.js-better-embed) library that I've made, you can see the code [here](https://github.com/Advanced-Command-Handler/Discord.js-Better-Embed).
 
-It has these fields: 
-| Name             | Description                                                            |
-| ---------------- | ---------------------------------------------------------------------- |
-| `checkSize()`    | Check the size of the Embed and throw an error if a field is too long. |
-| `cutIfTooLong()` | Check the size of the Embed and cut the fields that are too long.      |
+It has these fields:
+
+| Name | Description |
+| --- | --- |
+| `checkSize(field?)` | Check the size of the Embed fields and return the ones that are too long.<br/>You can also specify a field to check. |
+| `cutIfTooLong(field?)` | Check the size of the Embed fields and cut the fields that are too long.<br/>You can also specify a field to check and cut if it has to. |
+| `setImageFromFile(link)` | Set the image of the embed using a local file path. |
+| `setThumbnailFromFile(link)` | Set the thumbnail of the embed using a local file path. |
+| `throwIfTooLong(field?)` | Check the size of the Embed fields and throw an error if any is too long.<br/>You can also specify a field to check. |
 
 This is a class for creating an Embed Object, but a bit simpler like this :
 
@@ -30,13 +34,15 @@ embed.setAuthor('name', 'icon_url');
 
 embed.cutIfTooLong();
 ```
+
 ## Using templates
 
 Templates are a good way of automating and simplifying your code.
 You can use them like this:
+
 ```js
 BetterEmbed.templates.funny = {
-	title: '${client.user.username} says that you are funny !',
+    title: '${client.user.username} says that you are funny !',
     ...BetterEmbed.templates.color, // Adding the default 'color' template
 };
 
