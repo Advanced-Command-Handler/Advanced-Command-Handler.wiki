@@ -6,7 +6,7 @@ It has these fields:
 | `checkSize()`    | Check the size of the Embed and throw an error if a field is too long. |
 | `cutIfTooLong()` | Check the size of the Embed and cut the fields that are too long.      |
 
-This is a class for creating Embed Object, but a bit simpler like this :
+This is a class for creating an Embed Object, but a bit simpler like this :
 
 ```js
 // MessageEmbed:
@@ -45,5 +45,5 @@ message.channel.send(embed);
 ```
 
 This can simplify your embeds declarations and let you have more automation.
-Like if you use the `color` templates in your templates, if you change the template, every embeds will have a different color without changing anything to them!
+Like if you use the `color` templates in your templates, if you change the template, every embed will have a different color without changing anything to them!
 So feel free to add as many templates as you need.
