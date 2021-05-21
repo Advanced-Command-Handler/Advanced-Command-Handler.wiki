@@ -4,8 +4,13 @@ It has these fields:
 
 | Name | Description |
 | --- | --- |
-| `checkSize(field?)` | Check the size of the Embed fields and return the ones that are too long.<br/>You can also specify a field to check. |
+| `checkSize(field?)` | Check the size of the Embed fields and return the ones that are too long.<br/>You can also specify a field to check.<br/><br/>(_In `advanced-command-handler` before version 3.0, it returns an error if one field is too long._) |
 | `cutIfTooLong(field?)` | Check the size of the Embed fields and cut the fields that are too long.<br/>You can also specify a field to check and cut if it has to. |
+
+Available only in `advanced-command-handler` 3.0 :
+
+| Name | Description |
+| --- | --- |
 | `setImageFromFile(link)` | Set the image of the embed using a local file path. |
 | `setThumbnailFromFile(link)` | Set the thumbnail of the embed using a local file path. |
 | `throwIfTooLong(field?)` | Check the size of the Embed fields and throw an error if any is too long.<br/>You can also specify a field to check. |
