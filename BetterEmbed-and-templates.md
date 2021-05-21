@@ -46,9 +46,10 @@ Templates are a good way of automating and simplifying your code.
 You can use them like this:
 
 ```js
-BetterEmbed.templates.funny = {
+const {BetterEmbed, templates} = require('advanced-command-handler');
+templates.funny = {
     title: '${client.user.username} says that you are funny !',
-    ...BetterEmbed.templates.color, // Adding the default 'color' template
+    ...templates.color, // Adding the default 'color' template
 };
 
 const embed = BetterEmbed.fromTemplate('funny', {client: message.client});
