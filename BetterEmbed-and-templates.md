@@ -7,7 +7,7 @@ It has these fields:
 | `checkSize(field?)` | Check the size of the Embed fields and return the ones that are too long.<br/>You can also specify a field to check.<br/><br/>(_In `advanced-command-handler` before version 3.0, it returns an error if one field is too long._) |
 | `cutIfTooLong(field?)` | Check the size of the Embed fields and cut the fields that are too long.<br/>You can also specify a field to check and cut if it has to. |
 
-Available only in `advanced-command-handler` 3.0 :
+Available only in `advanced-command-handler` 3.0 or `Better-Embed` 1.2.0 :
 
 | Name | Description |
 | --- | --- |
