@@ -22,3 +22,7 @@
 - [Logger](https://github.com/Advanced-Command-Handler/Advanced-Command-Handler/wiki/Logger)
 - [BetterEmbeds & Templates](https://github.com/Advanced-Command-Handler/Advanced-Command-Handler/wiki/BetterEmbed-and-templates)
 - [Utils functions](https://github.com/Advanced-Command-Handler/Advanced-Command-Handler/wiki/Utils)
+
+# Additional Information
+
+- [Updateing from v2 to v3](https://github.com/Advanced-Command-Handler/Advanced-Command-Handler/wiki/v2-to-v3-migration-guide)
