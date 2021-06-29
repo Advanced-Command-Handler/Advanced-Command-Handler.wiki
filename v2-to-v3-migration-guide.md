@@ -4,7 +4,7 @@ The v3 of the CommandHandler introduced a lot of new features I wanted to add fo
 
 # Breaking changes
 
-Library now requires `Node.js` v16 as minimum required version.
+Library now requires at least `Node.js` v16.
 
 ## AdvancedClient
 
