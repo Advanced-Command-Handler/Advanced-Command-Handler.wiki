@@ -25,4 +25,4 @@
 
 # Additional Information
 
-- [Updateing from v2 to v3](https://github.com/Advanced-Command-Handler/Advanced-Command-Handler/wiki/v2-to-v3-migration-guide)
+- [Updating from v2 to v3](https://github.com/Advanced-Command-Handler/Advanced-Command-Handler/wiki/v2-to-v3-migration-guide)
