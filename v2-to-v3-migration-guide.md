@@ -230,7 +230,7 @@ It is used by the `execute` method.
 
 CommandContext is a new class used across many methods in the [Command](#Command) class.
 
-See on the documentation what properties & methods this class include.
+See on the [documentation](https://advanced-command-handler.github.io/classes/commandcontext.html) what properties & methods this class include.
 
 ## CommandHandler
 
@@ -266,7 +266,7 @@ See their
 
 `ImageCommand` is a new subclass of the class `Command` that should be used for commands returning embeds with an image or local images.
 
-It adds `sendLocalImage(options)` & `sendImageEmbed(options)` methods, see on the documentation how to use them.
+It adds `sendLocalImage(options)` & `sendImageEmbed(options)` methods, see on the [documentation](https://advanced-command-handler.github.io/classes/imagecommand.html) how to use them.
 
 ## Logger
 
@@ -338,7 +338,7 @@ SubCommand has the same field as `Command` class except that its run function us
 
 `SubCommandContext` is a new class extending `CommandContext`, used in run functions of SubCommands.
 
-See on the documentation what properties & methods this class include.
+See on the [documentation](https://advanced-command-handler.github.io/docs/classes/subcommandcontext.html) what properties & methods this class include.
 
 ## Types
 
