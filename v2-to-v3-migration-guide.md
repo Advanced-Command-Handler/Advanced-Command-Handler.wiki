@@ -4,7 +4,7 @@ The v3 of the CommandHandler introduced a lot of new features I wanted to add fo
 
 # How to install it
 
-Library now requires at least `Node.js` v16 which is LTS.
+Library now requires at least `Node.js` v16, which is LTS.
 Just select the beta version from npm.
 ```
 npm i -s advanced-command-handler@beta
@@ -35,7 +35,7 @@ This method has been removed because of the method being not coherent with the c
 ```
 
 > Note :
-> `checkSize` method still exists but now just returns an object containing the errored fields.
+> `checkSize` method still exists, but now just returns an object containing the fields too long.
 
 ## CommandHandler
 
@@ -106,7 +106,7 @@ This choice was taken by me, so you can define methods in your classes that will
 
 ## DeleteMessageOptions
 
-`DeleteMessageOptions#options` has been removed as a message cannot be deleted with a reason in the new Discord API.
+`DeleteMessageOptions#options` has been removed, as a message cannot be deleted with a reason in the new Discord API.
 
 ```diff
 - command.deleteMessage({message, {timeout: 1000}})
@@ -154,7 +154,7 @@ module.exports = class ReadyEvent extends Event {
 + Logger.debug(`debug ${setColor(LogType.debug, 'message')}`);
 ```
 
-`test` has been renamed to `debug` because it's a more logic feature & name and it was more used for debugging than testing
+`test` has been renamed to `debug` because it's a more logic feature & name, and it was more used for debugging than testing
 
 `LogType` is now a TS enum rather than an object, it's for having better type checking and better code.
 
@@ -186,14 +186,14 @@ These are just shortcuts of the normal code to get them.
 
 ## Command
 
-As you now have to extends the `Command` class to define a command, there are some included new classes with pre-defined methods, see [ImageCommand](#Imagecommand) & [SlowCommand](#SlowCommand), you should also do this for commands with a lot of same behavior.
+As you now have to extend the `Command` class to define a command, there are some included new classes with pre-defined methods, see [ImageCommand](#Imagecommand) & [SlowCommand](#SlowCommand), you should also do this for commands with a lot of same behavior.
 
 Commands can now have an overwritten `registerSubCommands` method for defining SubCommands.
 They also have a new `subCommand` method for registering a new SubCommand.
 
 #### Command#execute
 
-`execute(ctx)` is a new internal method that should not be overwritten, otherwrite command will not be properly executed with SubCommands.
+`execute(ctx)` is a new internal method that should not be overwritten, otherwise command will not be properly executed with SubCommands.
 
 > Note :
 > This method should on the other hand be used for custom `message` events.
@@ -212,7 +212,7 @@ They also have a new `subCommand` method for registering a new SubCommand.
 
 #### Command#subcommand
 
-`subCommand(name, options?, callback)` is a new metjhod for defining a SubCommand, it has to be used in the `registerSubcommands` method, if you register a SubCommand in the `run` method, the SubCommand will not be executed the first time.
+`subCommand(name, options?, callback)` is a new method for defining a SubCommand, it has to be used in the `registerSubcommands` method, if you register a SubCommand in the `run` method, the SubCommand will not be executed the first time.
 Example :
 
 ```js
@@ -242,7 +242,7 @@ See on the [documentation](https://advanced-command-handler.github.io/classes/co
 
 #### CommandHandler#getCommandAliasesAndNames
 
-`CommandHandler.getCommandAliasesAndNames()` is a new function returning in one array the name & all of the aliases of all commands.
+`CommandHandler.getCommandAliasesAndNames()` is a new function returning in one array the name & all the aliases of all commands.
 
 #### CommandHandler#getPrefixFromMessage
 
@@ -250,7 +250,7 @@ See on the [documentation](https://advanced-command-handler.github.io/classes/co
 
 #### CommandHandler#unloadCommand
 
-`CommandHandler.unloadCommand(name)` is a new function unloading the following command if found.
+`CommandHandler.unloadCommand(name)` is a new function, unloading the following command if found.
 
 #### CommandHandler#unloadEvent
 
@@ -338,22 +338,22 @@ It adds a `waitEmoji` property that is by default equals to `⌛` and the `start
 
 `SubCommand` is a new subclass of the class `Command`, it's useful for handling commands with different behavior of one command, it's not similar as arguments that are not currently handled.
 
-SubCommand has the same field as `Command` class except that its run function uses a `SubCommandContext` instead of a `CommandContext`.
+SubCommand has the same field as `Command` class, except that its run function uses a `SubCommandContext` instead of a `CommandContext`.
 
 ## SubCommandContext
 
-`SubCommandContext` is a new class extending `CommandContext`, used in run functions of SubCommands.
+`SubCommandContext` is a new class extending `CommandContext`, used in `run` functions of SubCommands.
 
 See on the [documentation](https://advanced-command-handler.github.io/docs/classes/subcommandcontext.html) what properties & methods this class include.
 
 ## Types
 
-There are some new util types exported.
+There are some new useful types exported.
 
 ```typescript
 export type Constructor<T extends {} = {}> = new (...args: any[]) => T;
-export type MaybeCommand = Constructor<Command> | {default: Constructor<Command>};
-export type MaybeEvent = Constructor<Event> | {default: Constructor<Event>};
+export type MaybeCommand = Constructor<Command> | {default: Constructor<Command>} | {[k: string]: Constructor<Command>};
+export type MaybeEvent = Constructor<Event> | {default: Constructor<Event>} | {[k: string]: Constructor<Event>};
 ```
 
-They are primarily used internally but I guess that it would be useful to export them.
+They are primarily used internally, but I think that it would be useless to export them.
