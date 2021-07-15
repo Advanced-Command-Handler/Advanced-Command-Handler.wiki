@@ -2,9 +2,15 @@
 
 The v3 of the CommandHandler introduced a lot of new features I wanted to add for a long time, it is a complete rewrite from scratch for the commands & events part and the v2 code is completely incompatible, so this is the guide to migrate your code.
 
-# Breaking changes
+# How to install it
 
-Library now requires at least `Node.js` v16.
+Library now requires at least `Node.js` v16 which is LTS.
+Just select the beta version from npm.
+```
+npm i -s advanced-command-handler@beta
+```
+
+# Breaking changes
 
 ## AdvancedClient
 
