@@ -27,4 +27,4 @@ CommandHandler.launch({
 
 ## Advanced usage
 You can see some advanced examples in [this repo](https://github.com/Ayfri/advanced-command-handler-examples).
-**Not updated (feel free to PR).**
+**Updated to 2.4.0.**
