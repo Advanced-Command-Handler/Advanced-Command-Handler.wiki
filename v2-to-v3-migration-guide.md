@@ -109,9 +109,14 @@ This choice was taken by me, so you can define methods in your classes that will
 `DeleteMessageOptions#options` has been removed, as a message cannot be deleted with a reason in the new Discord API.
 
 ```diff
-- command.deleteMessage({message, {timeout: 1000}})
+- command.deleteMessage({message, {timeout: 1000}});
 
-+ command.deleteMessage({message, timeout: 1000})
++ command.deleteMessage({message, timeout: 1000});
+```
+> Note<br>
+> You can also do this to delete the message of the command :
+```js
+ctx.deleteMessage(1000);
 ```
 
 ## Event
